@@ -514,7 +514,7 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T10:49:57Z",
-                "open_issues": 518,
+                "open_issues": 519,
                 "owner": "aws-amplify",
                 "repo": "amplify-js",
                 "stars": 9553,
@@ -623,8 +623,8 @@
                 "id": 11859481,
                 "language": "Haskell",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-18T20:44:25Z",
-                "open_issues": 75,
+                "last_commit": "2026-11-29T02:51:53Z",
+                "open_issues": 76,
                 "owner": "brendanhay",
                 "repo": "amazonka",
                 "stars": 618,
@@ -806,7 +806,7 @@
                 "open_issues": 13,
                 "owner": "aws",
                 "repo": "aws-sdk-php",
-                "stars": 6206,
+                "stars": 6207,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -918,7 +918,7 @@
                 "open_issues": 177,
                 "owner": "boto",
                 "repo": "boto3",
-                "stars": 9940,
+                "stars": 9944,
                 "topics": [
                   "aws",
                   "aws-sdk",
@@ -1008,7 +1008,7 @@
                 "open_issues": 177,
                 "owner": "boto",
                 "repo": "boto3",
-                "stars": 9940,
+                "stars": 9944,
                 "topics": [
                   "aws",
                   "aws-sdk",
@@ -1031,7 +1031,7 @@
                 "id": 6670942,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T20:19:36Z",
+                "last_commit": "2026-11-29T16:01:56Z",
                 "open_issues": 222,
                 "owner": "boto",
                 "repo": "botocore",
@@ -1473,11 +1473,11 @@
                 "id": 6780767,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T16:29:26Z",
-                "open_issues": 784,
+                "last_commit": "2026-11-29T18:42:55Z",
+                "open_issues": 791,
                 "owner": "aws",
                 "repo": "aws-cli",
-                "stars": 17392,
+                "stars": 17390,
                 "topics": [
                   "aws",
                   "aws-cli",
@@ -1647,11 +1647,11 @@
                 "id": 6780767,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T16:29:26Z",
-                "open_issues": 784,
+                "last_commit": "2026-11-29T18:42:55Z",
+                "open_issues": 791,
                 "owner": "aws",
                 "repo": "aws-cli",
-                "stars": 17392,
+                "stars": 17390,
                 "topics": [
                   "aws",
                   "aws-cli",
@@ -1804,7 +1804,7 @@
                 "open_issues": 2,
                 "owner": "99designs",
                 "repo": "aws-vault",
-                "stars": 8993,
+                "stars": 8992,
                 "topics": [
                   "aws",
                   "aws-vault",
@@ -1985,10 +1985,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T04:22:27Z",
-                "open_issues": 2931,
+                "open_issues": 2934,
                 "owner": "aws",
                 "repo": "aws-cdk",
-                "stars": 12994,
+                "stars": 12995,
                 "topics": [
                   "aws",
                   "cloud-infrastructure",
@@ -2011,8 +2011,8 @@
                 "id": 129005655,
                 "language": "Python",
                 "license": "MIT-0",
-                "last_commit": "2026-11-28T09:07:39Z",
-                "open_issues": 178,
+                "last_commit": "2026-11-29T09:09:32Z",
+                "open_issues": 177,
                 "owner": "aws-cloudformation",
                 "repo": "cfn-lint",
                 "stars": 2643,
@@ -2126,7 +2126,7 @@
                 "open_issues": 161,
                 "owner": "cloudtools",
                 "repo": "troposphere",
-                "stars": 4937,
+                "stars": 4936,
                 "topics": [
                   "aws-cloudformation",
                   "cloudformation",
@@ -2153,7 +2153,7 @@
                 "open_issues": 30,
                 "owner": "Sceptre",
                 "repo": "sceptre",
-                "stars": 1533,
+                "stars": 1534,
                 "topics": [
                   "aws",
                   "cloud",
@@ -2461,7 +2461,7 @@
                 "open_issues": 3,
                 "owner": "AppliedTrust",
                 "repo": "traildash",
-                "stars": 357,
+                "stars": 356,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -2489,7 +2489,7 @@
                 "open_issues": 15,
                 "owner": "amazon-archives",
                 "repo": "cloudwatch-logs-subscription-consumer",
-                "stars": 397,
+                "stars": 396,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -2573,7 +2573,7 @@
                 "open_issues": 169,
                 "owner": "jorgebastida",
                 "repo": "awslogs",
-                "stars": 4988,
+                "stars": 4987,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -3173,7 +3173,7 @@
                 "language": "TypeScript",
                 "license": "MIT-0",
                 "last_commit": "2026-11-28T00:10:11Z",
-                "open_issues": 28,
+                "open_issues": 30,
                 "owner": "aws-samples",
                 "repo": "aws-dynamodb-examples",
                 "stars": 606,
@@ -3512,7 +3512,7 @@
                 "open_issues": 49,
                 "owner": "lyft",
                 "repo": "confidant",
-                "stars": 1849,
+                "stars": 1850,
                 "topics": [
                   "lyft"
                 ]
@@ -3934,7 +3934,7 @@
                 "open_issues": 57,
                 "owner": "kelseyhightower",
                 "repo": "kubernetes-the-hard-way",
-                "stars": 50891,
+                "stars": 50900,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -3951,7 +3951,7 @@
                 "id": 64654523,
                 "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:37:52Z",
+                "last_commit": "2026-11-29T00:40:17Z",
                 "open_issues": 39,
                 "owner": "openebs",
                 "repo": "openebs",
@@ -4058,7 +4058,7 @@
                 "open_issues": 0,
                 "owner": "alestic",
                 "repo": "ec2-consistent-snapshot",
-                "stars": 434,
+                "stars": 433,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -4654,7 +4654,7 @@
                 "open_issues": 23,
                 "owner": "elastic",
                 "repo": "elasticsearch-cloud-aws",
-                "stars": 575,
+                "stars": 574,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -5185,7 +5185,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-11T15:41:19Z",
-                "open_issues": 500,
+                "open_issues": 501,
                 "owner": "aws",
                 "repo": "chalice",
                 "stars": 11060,
@@ -5467,7 +5467,7 @@
                 "open_issues": 1206,
                 "owner": "serverless",
                 "repo": "serverless",
-                "stars": 46930,
+                "stars": 46932,
                 "topics": [
                   "aws",
                   "aws-dynamodb",
@@ -5813,7 +5813,7 @@
                 "open_issues": 41,
                 "owner": "garnaat",
                 "repo": "kappa",
-                "stars": 890,
+                "stars": 889,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -6419,7 +6419,7 @@
                 "open_issues": 785,
                 "owner": "getredash",
                 "repo": "redash",
-                "stars": 28909,
+                "stars": 28913,
                 "topics": [
                   "analytics",
                   "athena",
@@ -6509,7 +6509,7 @@
                 "open_issues": 4,
                 "owner": "awslabs",
                 "repo": "route53-infima",
-                "stars": 360,
+                "stars": 361,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -6530,7 +6530,7 @@
                 "open_issues": 33,
                 "owner": "barnybug",
                 "repo": "cli53",
-                "stars": 2139,
+                "stars": 2138,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -6576,10 +6576,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-27T19:59:21Z",
-                "open_issues": 1369,
+                "open_issues": 1378,
                 "owner": "rclone",
                 "repo": "rclone",
-                "stars": 61346,
+                "stars": 61373,
                 "topics": [
                   "azure-blob",
                   "azure-blob-storage",
@@ -6621,7 +6621,7 @@
                 "open_issues": 78,
                 "owner": "minio",
                 "repo": "minio",
-                "stars": 61262,
+                "stars": 61273,
                 "topics": [
                   "amazon-s3",
                   "cloud",
@@ -6652,10 +6652,10 @@
                 "language": "Go",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T14:41:17Z",
-                "open_issues": 133,
+                "open_issues": 134,
                 "owner": "mickael-kerjean",
                 "repo": "filestash",
-                "stars": 14935,
+                "stars": 14940,
                 "topics": [
                   "archiving",
                   "azure",
@@ -6791,7 +6791,7 @@
                 "open_issues": 195,
                 "owner": "peak",
                 "repo": "s5cmd",
-                "stars": 4241,
+                "stars": 4244,
                 "topics": [
                   "aws",
                   "cli",
@@ -6852,7 +6852,7 @@
                 "open_issues": 117,
                 "owner": "curtis0x",
                 "repo": "fake-s3",
-                "stars": 2917,
+                "stars": 2916,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -7054,7 +7054,7 @@
                 "language": "C",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-10-25T07:03:07Z",
-                "open_issues": 38,
+                "open_issues": 39,
                 "owner": "anomalizer",
                 "repo": "ngx_aws_auth",
                 "stars": 475,
@@ -7526,8 +7526,8 @@
                 "id": 23578850,
                 "language": "Ruby",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-28T12:37:18Z",
-                "open_issues": 25,
+                "last_commit": "2026-11-29T14:41:31Z",
+                "open_issues": 28,
                 "owner": "ruby-shoryuken",
                 "repo": "shoryuken",
                 "stars": 2125,
@@ -7565,7 +7565,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T09:11:01Z",
-                "open_issues": 76,
+                "open_issues": 79,
                 "owner": "aws",
                 "repo": "aws-sdk-pandas",
                 "stars": 4123,
@@ -7718,10 +7718,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T18:10:10Z",
-                "open_issues": 1757,
+                "open_issues": 1758,
                 "owner": "cloud-custodian",
                 "repo": "cloud-custodian",
-                "stars": 6119,
+                "stars": 6120,
                 "topics": [
                   "aws",
                   "azure",
@@ -7778,7 +7778,7 @@
                 "open_issues": 329,
                 "owner": "NixOS",
                 "repo": "nixops",
-                "stars": 2218,
+                "stars": 2219,
                 "topics": [
                   "aws",
                   "cloud",
@@ -7985,7 +7985,7 @@
                 "open_issues": 80,
                 "owner": "trailofbits",
                 "repo": "algo",
-                "stars": 30495,
+                "stars": 30492,
                 "topics": [
                   "ansible",
                   "encryption",
@@ -8014,11 +8014,11 @@
                 "id": 224386599,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T07:40:15Z",
-                "open_issues": 287,
+                "last_commit": "2026-11-29T15:06:38Z",
+                "open_issues": 298,
                 "owner": "bridgecrewio",
                 "repo": "checkov",
-                "stars": 9180,
+                "stars": 9182,
                 "topics": [
                   "aws",
                   "aws-security",
@@ -8053,7 +8053,7 @@
                 "open_issues": 84,
                 "owner": "Netflix",
                 "repo": "security_monkey",
-                "stars": 4363,
+                "stars": 4362,
                 "topics": [
                   "aws",
                   "aws-ec2",
@@ -8121,7 +8121,7 @@
                 "open_issues": 17,
                 "owner": "Netflix",
                 "repo": "bless",
-                "stars": 2757,
+                "stars": 2756,
                 "topics": [
                   "aws",
                   "bastion",
@@ -8237,7 +8237,7 @@
                 "open_issues": 8,
                 "owner": "jordanpotti",
                 "repo": "AWSBucketDump",
-                "stars": 1468,
+                "stars": 1469,
                 "topics": [
                   "bugbounty",
                   "enumeration",
@@ -8354,7 +8354,7 @@
                 "open_issues": 13,
                 "owner": "awslabs",
                 "repo": "ec2-spot-labs",
-                "stars": 982,
+                "stars": 983,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -8802,7 +8802,7 @@
                 "open_issues": 0,
                 "owner": "localstack",
                 "repo": "localstack",
-                "stars": 65095,
+                "stars": 65096,
                 "topics": [
                   "aws",
                   "cloud",
@@ -8831,7 +8831,7 @@
                 "open_issues": 34,
                 "owner": "Netflix",
                 "repo": "chaosmonkey",
-                "stars": 17277,
+                "stars": 17278,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -8894,7 +8894,7 @@
                 "open_issues": 129,
                 "owner": "spinnaker",
                 "repo": "spinnaker",
-                "stars": 9818,
+                "stars": 9819,
                 "topics": [
                   "continuous-delivery",
                   "continuous-deployment",
@@ -8997,7 +8997,7 @@
                 "open_issues": 36,
                 "owner": "donnemartin",
                 "repo": "dev-setup",
-                "stars": 6276,
+                "stars": 6275,
                 "topics": [
                   "android-development",
                   "aws",
@@ -9594,7 +9594,7 @@
                 "open_issues": 178,
                 "owner": "open-guides",
                 "repo": "og-aws",
-                "stars": 36461,
+                "stars": 36460,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:12.663Z"
@@ -9656,7 +9656,7 @@
                 "open_issues": 152,
                 "owner": "kilimchoi",
                 "repo": "engineering-blogs",
-                "stars": 39053,
+                "stars": 39059,
                 "topics": [
                   "engineering-blogs",
                   "lists",
@@ -9677,7 +9677,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:52:59.650Z",
+    "last_updated": "2026-11-29T19:12:04.328Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Amazon Web Services (AWS) libraries, open source repos, guides, blogs, and other resources.  Featuring the Fiery Meter of AWSome.",
@@ -9689,7 +9689,7 @@
       "open_issues": 109,
       "owner": "donnemartin",
       "repo": "awesome-aws",
-      "stars": 14202,
+      "stars": 14199,
       "topics": [
         "aws",
         "aws-cli",
